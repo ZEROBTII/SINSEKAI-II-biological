@@ -3,10 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; connect-src https://raw.githubusercontent.com/ZEROBTII/SINSEKAI-II-guide-data/main/latest.txt; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data: https://sinsekai-ii-server.jp/about/biological/field.jpg; connect-src https://raw.githubusercontent.com/ZEROBTII/SINSEKAI-II-guide-data/main/latest.txt; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#174c38">
+<link rel="canonical" href="https://sinsekai-ii-server.jp/about/biological/">
+<script>(() => {
+  const cover = new Image();
+  cover.referrerPolicy = "no-referrer";
+  cover.onload = () => location.replace("https://sinsekai-ii-server.jp/about/biological/"+location.search+location.hash);
+  cover.src = "https://sinsekai-ii-server.jp/about/biological/field.jpg";
+  setTimeout(() => { cover.onload = null; }, 6000);
+})();</script>
 <title>SINSEKAI II 生物図鑑</title>
 <meta name="description" content="SINSEKAI II ドラゴントピアの生物図鑑。みんなでテイムした生物の種類に応じて、サーバー全体にボーナスがかかります。図鑑の完成率100％を目指そう！">
 <style>
