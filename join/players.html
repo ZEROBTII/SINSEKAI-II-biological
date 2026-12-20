@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'unsafe-inline'; script-src 'sha256-GJtgu4X2pXJ8SA44jJH6PgyK23gWPKYUs8L19Iv8zgc='; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'unsafe-inline'; script-src 'sha256-+n9hm77/olVSxbasGPHmOJIitzE1O9S7OBIJPGKHy5k='; base-uri 'none'; form-action 'none'">
 <meta name="theme-color" content="#082f60">
 <title>参加者ガイド ｜ SINSEKAI II</title>
 <meta name="description" content="SINSEKAI IIのプレイヤー向けガイド。ドラゴントピアの報酬を装備名から探す、Astraeosと設定を比べる、討伐称号や図鑑のボーナスを確認する。">
@@ -288,6 +288,7 @@ header,footer,#tabs,.tools,.filters,.js .tools,.js .filters,.hero img{display:no
     input.value='';clear.hidden=bar.hidden=empty.hidden=true;
     document.body.classList.remove('searching');
     records.forEach(r=>r.hidden=false);
+    all('.group').forEach(group=>group.hidden=false);
     all('.tier').forEach(row=>row.hidden=false);
     all('.hit').forEach(el=>el.classList.remove('hit'));
     all('.matches').forEach(el=>{el.hidden=true;el.textContent=''});
