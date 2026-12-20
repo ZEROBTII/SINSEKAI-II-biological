@@ -139,7 +139,7 @@ ul{list-style:none;padding:0 20px 6px}
 #join li:before{content:counter(steps);text-align:center;color:var(--ink);background:var(--gold);border-radius:50%;width:28px;height:28px;font-weight:900;line-height:28px}
 footer{padding-block:25px}
 footer a{font-weight:900}
-@media(max-width:970px){
+@media(max-width:1080px){
 .wide,.topbtn{display:none}
 .menu{display:block}
 .topbar{min-height:65px}
@@ -218,6 +218,11 @@ footer small{font-size:12px}
 .pledges b{color:var(--ink);display:block;font-size:16px}
 .pledges li:last-child{grid-column:1/-1}
 @media(max-width:700px){.pledges{grid-template-columns:1fr;gap:12px}}
+nav .path{font-weight:900;color:var(--gold)}.menu nav{max-height:calc(100dvh - 145px);overflow-y:auto}
+.guideLink{display:inline-flex;align-items:center;gap:14px;margin:20px 0 0;border-bottom:2px solid;font-weight:bold;line-height:1.6;padding:6px 0}
+.guideLink:after{content:'→'}.guideLink:hover{color:#ac301c;text-decoration:none}.navy .guideLink{color:var(--gold)}.navy .guideLink:hover{color:white}
+dl.loot{display:grid;grid-template-columns:repeat(3,1fr) 1.8fr}.loot dd{font-size:clamp(17px,2vw,25px);letter-spacing:0}.loot dd wbr{display:inline}
+@media(max-width:760px){dl.loot{grid-template-columns:1fr 1.25fr;row-gap:18px}.loot>div:nth-child(3){border-left:0}.loot dd{font-size:clamp(16px,4.4vw,21px)}}
 </style>
 </head>
 <body id="top">
@@ -245,10 +250,10 @@ footer small{font-size:12px}
 <header>
   <div class="wrap topbar">
     <a href="#top" class="brand"><svg aria-hidden="true"><use href="#compass"/></svg>SINSEKAI II</a>
-    <nav class="wide" aria-label="メインメニュー"><a href="#maps">マップ・設定</a><a href="#rewards">報酬</a><a href="#guide">生物図鑑</a><a href="#mods">MOD</a><a href="#rules">ルール・FAQ</a></nav>
+    <nav class="wide" aria-label="メインメニュー"><a class="path" href="./players.html">参加者ガイド</a><a href="#maps">マップ・設定</a><a href="#rewards">報酬</a><a href="#guide">生物図鑑</a><a href="#mods">MOD</a><a href="#rules">ルール・FAQ</a></nav>
     <a class="btn topbtn" href="./join.html">参加申請 <svg aria-hidden="true"><use href="#arrow"/></svg></a>
     <details class="menu"><summary>メニュー<span></span></summary>
-      <nav aria-label="ページ内メニュー"><a href="#maps">マップ・設定</a><a href="#rewards">独自報酬</a><a href="#guide">生物図鑑・称号</a><a href="#mods">導入MOD</a><a href="#rules">ルール・FAQ</a><a href="#join">参加の流れ</a></nav>
+      <nav aria-label="メニュー"><a class="path" href="./players.html">参加者ガイド　→</a><a href="#maps">マップ・設定</a><a href="#rewards">独自報酬</a><a href="#guide">生物図鑑・称号</a><a href="#mods">導入MOD</a><a href="#rules">ルール・FAQ</a><a href="#join">参加の流れ</a></nav>
     </details>
   </div>
 </header>
@@ -284,21 +289,24 @@ footer small{font-size:12px}
   <div class="settings" id="settings"><div><h3>ドラゴントピアの設定</h3><p>相棒を育てやすく、ボス攻略には手応えを。気軽に遊べて、緩すぎないバランスを目指しています。</p></div>
     <dl><div><dt>定員</dt><dd><b>32</b>人</dd></div><div><dt>テイム</dt><dd><b>5</b>倍</dd></div><div><dt>生物の成長</dt><dd><b>15</b>倍</dd></div></dl>
   </div>
+  <a class="guideLink" href="./players.html#settings">両マップの設定を比べる</a>
 </section>
 <section id="rewards" class="navy">
 <div class="wrap block">
   <p class="index">02　<span>REWARDS　/　DRAGONTOPIA</span></p>
   <h2>今夜は、何を狙う？</h2>
-  <p>クレート、ミッション、ボス戦の報酬を独自に調整。欲しい装備に合わせて、出やすいミッションを選びましょう。</p>
+  <p>クレート、ミッション、ボス戦の報酬を独自に調整。欲しい装備に合わせて、出やすいミッションを選びましょう。エレメントノード防衛戦でも、クリア時の報酬箱から錬金装備がドロップすることがあります。</p>
   <dl class="loot">
     <div><dt>サドル</dt><dd>負傷竜救助</dd></div>
     <div><dt>武器・道具</dt><dd>要塞攻略</dd></div>
     <div><dt>防具</dt><dd>捕獲竜解放</dd></div>
+    <div><dt>錬金装備</dt><dd>エレメントノード<wbr>防衛戦</dd></div>
   </dl>
   <div class="rare">
     <div><span>RARE DROP</span><h3>限界突破設計図</h3></div>
-    <p>β・αミッションと、ボス「ドラソラック」の全難度で、通常の性能上限を超える設計図を狙えます。ミッションのサドル候補は各119種。ドラソラック戦ではTEKライフルやティラノサウルスのTEKサドルも抽選対象です。</p>
+    <p>負傷竜救助・要塞攻略・捕獲竜解放のβ・αと、ボス「ドラソラック」の全難度で、通常の性能上限を超える設計図を狙えます。この3つのミッションではサドルなど各119種の騎乗装備が候補です。ドラソラック戦ではTEKライフルやティラノサウルスのTEKサドルも抽選対象です。</p>
   </div>
+  <a class="guideLink" href="./players.html#rewards">報酬一覧で装備の入手先を探す</a>
 </div></section>
 <section id="guide" class="wrap block">
   <p class="index">03　<span>EVENTS &amp; TITLES</span></p>
@@ -319,7 +327,7 @@ footer small{font-size:12px}
       <a href="https://zerobtii.github.io/SINSEKAI-II-biological/" class="under">生物図鑑を開く ↗</a>
     </div>
   </div>
-  <div class="titlebox" id="titles"><h3>次の称号まで、あと何時間？</h3><p>プレイ時間やレベルに応じて称号を獲得。Discordでキャラクターを連携すると、累計ログイン時間や参加日数、マップごとの記録、次の実績までの進み具合が分かります。今後も新しいイベントや機能を追加していきます。</p></div>
+  <div class="titlebox" id="titles"><h3>冒険の記録が、あなたの称号に。</h3><p>プレイ時間やレベルに応じて称号を獲得。ボス「ドラソラック」の討伐記録が確認されると、難易度ごとの称号もDiscordで付与されます。Discordでキャラクターを連携すると、累計ログイン時間や参加日数、マップごとの記録、次の実績までの進み具合が分かります。今後も新しいイベントや機能を追加していきます。</p><a class="guideLink" href="./players.html#titles">称号と図鑑ボーナスを見る</a></div>
 </section>
 <section class="band" id="mods"><div class="wrap block">
   <p class="index">04　<span>MODS　/　DRAGONTOPIA</span></p>
@@ -363,14 +371,13 @@ footer small{font-size:12px}
   <div class="rule"><h3>ソロでも、トライブでも。</h3><p>一人でのんびり遊ぶ日も、仲間とボスに挑む日も、互いのペースを大切に。交流やトライブ加入は自由です。</p>
 <ul class="pledges">
 <li><b>相手を尊重する</b>初対面の方には丁寧な言葉で。暴言や嫌がらせ、しつこい勧誘はやめましょう。</li>
-<li><b>借りる前にひと声</b>他の人のアイテム・生物・設備を使うときは、先に本人の許可をもらいましょう。</li>
-<li><b>みんなの通り道を守る</b>洞窟の入口や主要な資源の採取場所をふさがず、使い終えた罠は片づけましょう。</li>
+<li><b>借りる前にひと声</b>同じトライブでも、他の人のアイテム・生物・設備を使うときは、先に本人の許可をもらいましょう。</li>
+<li><b>みんなの通り道を守る</b>洞窟の入口や主要な資源の採取場所をふさがないようにしましょう。</li>
 <li><b>公平に遊ぶ</b>テイムの横取りや攻略の妨害、チートや不具合の悪用は禁止です。困ったら運営にご相談ください。</li>
 <li><b>接続情報を守る</b>パスワードは参加者だけのものです。配信やスクリーンショットへの映り込みにもご注意ください。</li>
 </ul></div>
   <div id="faq">
-    <details><summary>Discordでどうやって参加申請しますか？</summary><p>「参加申請はこちら」からDiscordを開き、質問に回答して送信してください。運営が内容を確認します。XへのDMは不要です。</p></details>
-    <details><summary>ゲームへの接続方法はどこで分かりますか？</summary><p>承認後、Discordのルール投稿に✅を付け、#雑談 でひと言ご挨拶を。#サーバー設定🔧 で接続先を確認し、ゲームにログインしてください。</p></details>
+    <details><summary>Discordでどうやって参加申請しますか？</summary><p>「参加申請はこちら」からDiscordを開き、質問に回答して送信してください。運営が内容を確認します。</p></details>
     <details><summary>キャラクターの連携はどこから？</summary><p>ゲームにログインしたまま、Discordの <strong>#マイプロフィール → 連携確認・登録</strong> を開きます。自分のサバイバー名とプレイヤー名の組を選び、「自分のキャラクターとして連携」を押してください。</p></details>
     <details><summary>ARKが初めてでも参加できますか？</summary><p>もちろんです！ 初めての方も復帰勢も歓迎しています。分からないことはDiscordで気軽に聞いてください。</p></details>
     <details><summary>トライブに入る必要はありますか？</summary><p>ソロでの建築も、仲間探しも、お友達同士やトライブごとの参加も歓迎です。生物図鑑はソロでも進められます。</p></details>
@@ -380,7 +387,7 @@ footer small{font-size:12px}
 <section class="navy" id="join"><div class="wrap block">
   <p class="index">06　<span>JOIN US</span></p>
   <h2>最初の島を、選ぼう。</h2>
-  <p>Discordの参加申請で、遊びたいことや興味を持ったきっかけをひと言お聞かせください。XのDMは不要です。</p><ol><li>Discordで参加申請</li><li>運営が確認・承認</li><li>Discordに参加して接続方法を確認</li></ol>
+  <p>Discordの参加申請で、遊びたいことや興味を持ったきっかけをひと言お聞かせください。</p><ol><li>Discordで参加申請</li><li>運営が確認・承認</li><li>Discordに参加して接続方法を確認</li></ol>
   <a class="btn" href="./join.html">参加申請はこちら <svg aria-hidden="true"><use href="#arrow"/></svg></a>
 </div></section>
 </main>
